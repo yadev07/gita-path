@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/css/dashboard.css">
+    <!-- <link href="https://fonts.googleapis.com/css?family=Segoe+UI:400,700&display=swap" rel="stylesheet"> -->
+</head>
+
+
+<body>
+    <div class="dashboard-container">
+        <div class="dashboard-header">
+            <h2>Welcome, {{ name }}!</h2>
+            <a href="/logout">Logout</a>
+        </div>
+        <h3 style="color:#10ac84; margin-bottom:18px;">Gita Path</h3>
+        <form id="chatForm" method="POST" action="/dashboard">
+            <input type="text" name="message" placeholder="Ask something..." required>
+            <button type="submit">Send</button>
+        </form>
+        <div id="chatArea">
+            {% if response %}
+            <label for="chatArea" style="color:#10ac84; margin-bottom:18px;">Gita Path says</label>
+            <div class="gita-response" style="white-space: pre-line; font-size:1.08em; color:#222f3e;">
+                {{ response|safe }}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</body>
+
+</html>

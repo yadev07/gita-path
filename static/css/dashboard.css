@@ -1,0 +1,75 @@
+body {
+    background: linear-gradient(120deg, #f8fafc 0%, #e0eafc 100%);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.dashboard-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(16, 172, 132, 0.12);
+    padding: 32px 36px 36px 36px;
+}
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+.dashboard-header h2 {
+    color: #10ac84;
+    margin: 0;
+}
+.dashboard-header a {
+    color: #ee5253;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+.dashboard-header a:hover {
+    color: #222f3e;
+}
+#chatForm {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+#chatForm input[type="text"] {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid #c8d6e5;
+    border-radius: 8px;
+    font-size: 1em;
+    outline: none;
+    transition: border 0.2s;
+}
+#chatForm input[type="text"]:focus {
+    border: 1.5px solid #10ac84;
+}
+#chatForm button {
+    background: #10ac84;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#chatForm button:hover {
+    background: #222f3e;
+}
+.gita-response {
+    background: #f1f2f6;
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-top: 10px;
+    box-shadow: 0 2px 8px rgba(16, 172, 132, 0.07);
+    font-size: 1.05em;
+}
+.gita-response strong {
+    color: #10ac84;
+}
